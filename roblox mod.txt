@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roblox Game Boosting | BloxLevels</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --accent: #00a2ff;
+      --dark: #1f1f1f;
+      --light: #f5f5f5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    body { background: var(--dark); color: var(--light); line-height: 1.55; }
+    header { text-align: center; padding: 3rem 1rem 2rem; }
+    header h1 { font-size: 2.2rem; color: var(--accent); }
+    header p { margin-top: .5rem; opacity: .8; }
+    section { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
+    .cards { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; }
+    .card {
+      background: #282828;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      padding: 1.8rem 1.5rem;
+      width: 260px;
+      text-align: center;
+      transition: transform .2s, border-color .2s;
+    }
+    .card:hover { transform: translateY(-6px); border-color: var(--accent); }
+    .card h3 { color: var(--accent); margin-bottom: .7rem; font-size: 1.3rem; }
+    .price { font-size: 2rem; font-weight: 700; margin: .5rem 0 1rem; }
+    .perks { list-style: none; font-size: .95rem; opacity: .85; margin-bottom: 1.5rem; }
+    .perks li { margin: .3rem 0; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: .7rem 1.4rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn:hover { background: #0087d4; }
+    footer { text-align: center; padding: 2rem 1rem 3rem; font-size: .85rem; opacity: .6; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BloxLevels</h1>
+    <p>Safe, hand-done modded lobbies for your favorite Roblox games.</p>
+  </header>
+
+  <section>
+    <div class="cards">
+      <div class="card">
+        <h3>One Modded Game</h3>
+        <div class="price">$5</div>
+        <ul class="perks">
+          <li>1 modded game of choice</li>
+        </ul>
+        <a class="btn" href="https://discord.gg/DU4rVNbS" target="_blank">Order on Discord</a>
+      </div>
+
+      <div class="card">
+        <h3>Two Modded Games</h3>
+        <div class="price">$10</div>
+        <ul class="perks">
+          <li>2 modded games of choice</li>
+        </ul>
+        <a class="btn" href="https://discord.gg/DU4rVNbS" target="_blank">Order on Discord</a>
+      </div>
+
+      <div class="card">
+        <h3>Three Modded Games</h3>
+        <div class="price">$15</div>
+        <ul class="perks">
+          <li>3 modded games of choice</li>
+        </ul>
+        <a class="btn" href="https://discord.gg/DU4rVNbS" target="_blank">Order on Discord</a>
+      </div>
+
+      <div class="card">
+        <h3>Four Modded Games</h3>
+        <div class="price">$20</div>
+        <ul class="perks">
+          <li>4 modded games of choice</li>
+        </ul>
+        <a class="btn" href="https://discord.gg/DU4rVNbS" target="_blank">Order on Discord</a>
+      </div>
+
+      <div class="card">
+        <h3>Five Modded Games</h3>
+        <div class="price">$25</div>
+        <ul class="perks">
+          <li>5 modded games of choice</li>
+        </ul>
+        <a class="btn" href="https://discord.gg/DU4rVNbS" target="_blank">Order on Discord</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    We never ask for your Roblox password. All boosts done through temporary private-server invites.<br>
+    &copy; <span id="yr"></span> BloxLevels — not affiliated with Roblox Corp.
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
